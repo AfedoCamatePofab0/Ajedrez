@@ -1,0 +1,63 @@
+AJEDREZ 3D PARA EL IPHONE (app web, gratis)
+
+Esta carpeta es el juego completo. No necesita Mac ni la App Store.
+La subes una vez a internet (gratis), la abres en Safari y la agregas a tu
+pantalla de inicio. Después funciona sin internet.
+
+Antes de empezar: descomprime el .zip en tu computadora. Te queda una carpeta
+llamada "ajedrez-iphone" con index.html adentro.
+
+------------------------------------------------------------
+OPCIÓN A (la más fácil): NETLIFY
+------------------------------------------------------------
+1. En tu computadora entra a https://app.netlify.com y crea una cuenta gratis
+   (puedes entrar con tu correo o con Google).
+2. Ya dentro, busca "Add new project" (o "Add new site") y elige
+   "Deploy manually" (subir a mano).
+3. Arrastra la carpeta "ajedrez-iphone" completa al cuadro que dice
+   "Drag and drop your project folder here".
+4. Espera unos segundos. Netlify te da una dirección parecida a
+   https://nombre-raro-123.netlify.app. Esa es tu app.
+   (En "Site configuration" > "Change site name" puedes ponerle un nombre más
+   fácil, por ejemplo ajedrez-alfredo.)
+
+------------------------------------------------------------
+OPCIÓN B: GITHUB PAGES
+------------------------------------------------------------
+1. Crea una cuenta gratis en https://github.com
+2. Arriba a la derecha toca "+" > "New repository". Ponle un nombre, por
+   ejemplo "ajedrez", déjalo en "Public" y toca "Create repository".
+3. En la página del repositorio toca "uploading an existing file".
+   Abre la carpeta "ajedrez-iphone", selecciona TODO lo que hay adentro
+   (archivos y carpetas) y arrástralo a la página. Usa Chrome o Edge para que
+   se suban también las carpetas. Abajo toca "Commit changes".
+4. Ve a "Settings" > "Pages". En "Branch" elige "main" y "/ (root)" y toca
+   "Save".
+5. Espera uno o dos minutos y recarga. Arriba aparece tu dirección, parecida a
+   https://tu-usuario.github.io/ajedrez/
+
+------------------------------------------------------------
+INSTALARLA EN EL IPHONE
+------------------------------------------------------------
+1. Abre la dirección en Safari (tiene que ser Safari), con internet.
+2. Espera a que el botón diga "Empezar partida". En ese momento el juego ya
+   quedó guardado en el teléfono.
+3. Toca el botón Compartir (el cuadro con la flecha hacia arriba).
+4. Baja y toca "Agregar a pantalla de inicio" (o "Agregar a inicio").
+   Si aparece "Abrir como app web", déjalo encendido. Toca "Agregar".
+5. Abre el juego desde el ícono del caballo. Se ve en pantalla completa,
+   como una app. Ábrelo así una vez con internet; después ya funciona sin
+   conexión.
+
+------------------------------------------------------------
+BUENO SABER
+------------------------------------------------------------
+- La dirección es pública: cualquiera que la tenga puede abrir el juego.
+  No guarda nada tuyo en internet. En GitHub, el código también queda a la
+  vista.
+- Tu Elo y tu historial se guardan solo en el iPhone, dentro de la app.
+  Son aparte de los del juego en Claude. Si borras el ícono, se borran.
+- Si algún día cambias archivos, súbelos de nuevo y en sw.js cambia
+  ajedrez3d-v1 por ajedrez3d-v2, para que el teléfono tome la versión nueva.
+- Licencias: Stockfish es software libre (GPL v3). Los avisos de licencia
+  están en LICENCIAS.txt y en la carpeta vendor. Déjalos en la carpeta.
